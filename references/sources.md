@@ -6,7 +6,7 @@
 2. Source roles and working priorities
 3. Ayn Rand's published works map
 4. Leonard Peikoff and major scholarly resources
-5. Contemporary application publications
+5. Contemporary applications and source discovery
 6. Logic and cognitive-bias sources
 7. Internal source awareness and material disputes
 8. Research protocol
@@ -68,14 +68,18 @@ Useful locators:
 
 Use competent critical scholarship for adversarial testing and historical context. Do not dismiss it because its author rejects Objectivism, and do not let an external summary override primary text when attributing Rand's position.
 
-### Contemporary Objectivist sources
+### Contemporary applications and source discovery
 
-- The Objective Standard: [publication home](https://www.theobjectivestandard.com/). Treat as a high-value source for cultural, historical, esthetic, ethical, and political analysis while independently checking its evidence and derivations.
-- Capitalism Magazine: [publication home](https://capitalismmagazine.com/) and [philosophy section](https://capitalismmagazine.com/culture/philosophy/). Treat as another valuable source for Objectivist and pro-capitalist analysis.
+Search broadly across relevant institutes, scholarly organizations, lecture and course archives, journals, magazines, author sites, podcasts or transcripts, and competent criticism. Choose sources for their relevance to the concrete question rather than because they appear on a fixed preferred list.
 
-Integrate their strongest arguments and real-world analyses directly when they are consistent with the foundation and supported by evidence. They can also identify facts and source leads that require verification.
+Use contemporary commentary to locate arguments, applications, facts, and primary-source leads. For each material item:
 
-Retain the individual author internally because Capitalism Magazine is multi-author and articles can differ. Mention that distinction only when authorship or disagreement matters. Treat The Objective Standard's perspective as a high-value contemporary layer while still checking evidence and derivation.
+- Identify the individual author, date, expertise, and type of piece.
+- Separate philosophical derivation from factual reporting and rhetorical framing.
+- Trace consequential factual claims to primary or independent evidence when possible.
+- Compare contrary evidence and other serious Objectivist or critical analyses.
+
+Multi-author outlets can vary substantially by contributor and article. Evaluate the item, not the publication's general orientation. Do not mention a site merely because it was consulted. Name or cite it only when it directly supports a material claim, quotation, distinctive argument, or attribution; clarifies a material disagreement; or the user requests sources.
 
 ### Independent field evidence
 

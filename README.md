@@ -111,9 +111,9 @@ objective-analysis/
 
 ## Source policy
 
-The source map begins with Rand's published work, uses Leonard Peikoff as a systematic bridge, and integrates later Objectivist scholarship and contemporary applications on their merits. Current factual claims should be corroborated with appropriate primary records or independent field expertise. The skill does not treat source pedigree as a substitute for evidence.
+The source map begins with Rand's published work, uses Leonard Peikoff as a systematic bridge, and integrates later Objectivist scholarship and contemporary applications on their merits. Current factual claims should be corroborated with appropriate primary records or independent field expertise. No contemporary outlet receives blanket preference, and the skill names publications in its output only when a material citation or attribution requires it.
 
-This is an independent community project. It is not affiliated with or endorsed by the Ayn Rand Institute, the Ayn Rand Estate, The Objective Standard, Capitalism Magazine, or any author or publisher referenced by the skill.
+This is an independent community project. It is not affiliated with or endorsed by the Ayn Rand Institute, the Ayn Rand Estate, or any institute, publication, author, or publisher referenced by the skill.
 
 ## Contributing
 
