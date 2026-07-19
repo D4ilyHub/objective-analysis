@@ -1,0 +1,6 @@
+interface:
+  display_name: "Objective Analysis"
+  short_description: "Objectivist logic, bias, and fallacy audit"
+  default_prompt: "Use $objective-analysis to reality-check this claim through Objectivism."
+policy:
+  allow_implicit_invocation: true
